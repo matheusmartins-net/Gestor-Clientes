@@ -1,0 +1,27 @@
+# Build results
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio
+.vs/
+*.vsidx
+*.vssscc
+
+# Rider
+.idea/
+
+# Data files
+clientes.json
+
+# OS files
+.DS_Store
+Thumbs.db
